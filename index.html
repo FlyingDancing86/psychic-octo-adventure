@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF6EF">
+  <meta name="description" content="拾光备忘 TimeNote — 安排今天，也留住今天">
+  <title>拾光备忘 TimeNote</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">拾光备忘 <span class="brand-en">TimeNote</span></div>
+      <div class="topbar-date" id="topbarDate"></div>
+    </header>
+
+    <main class="views">
+      <section class="view active" id="view-today"></section>
+      <section class="view" id="view-plan"></section>
+      <section class="view" id="view-notes"></section>
+      <section class="view" id="view-review"></section>
+    </main>
+
+    <nav class="tabbar">
+      <button class="tab active" data-view="today"><span class="ic">☀️</span><span>今天</span></button>
+      <button class="tab" data-view="plan"><span class="ic">📅</span><span>计划</span></button>
+      <button class="tab" data-view="notes"><span class="ic">💡</span><span>灵感</span></button>
+      <button class="tab" data-view="review"><span class="ic">📖</span><span>回顾</span></button>
+    </nav>
+
+    <button class="fab" id="fabAdd" onclick="onFabAdd()" style="display:none">＋</button>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal" id="modal"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
